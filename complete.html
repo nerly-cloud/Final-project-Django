@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>complete</title>
+</head>
+<body>
+    {% extends "forum/base.html" %}
+    {% block title %}Complete{% endblock %}
+    {% block content %}
+    <h2>password changed</h2>
+    <p class="text-muted">Your password has been changed successfully.you can log in now.</p>
+    <a class ="btn btn-primary" href="{% url 'login' %}">Login</a>
+    {%endblock %}
+</body>
+</html>

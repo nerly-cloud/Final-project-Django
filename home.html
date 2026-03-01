@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>home</title>
+</head>
+<body>
+    {% extends "forum/base.html"}
+    {% block title %}boards{% endblock %}
+    {% block content %}
+    <h1 class="mb-4">Discussion Boards</h1>
+    <div class="list-group">
+        {% for board in boards %}
+        <a href="{% url 'board_topics' board.id %}" class="list-group-item list-group-item-action">
+            <h5 class="mb-1">{{ board.name }}</h5>
+            <p class="mb-1">{{ board.description }}</p>
+        </a>
+        {% endfor %}
+
+</body>
+</html>
